@@ -18,7 +18,7 @@ This program is a clone of the FreeCodeCamp testimonials page, built using React
 ---
 ## 🚀 Instalación y Configuración Local
 ```bash
-git clone https://github.com/didier416/clon-testimonios-freecodecamp.git
+git https://github.com/didier416/clon-testimonios-freecodecamp.git
 cd testimonios-freecodecamp
 npm install # o composer install
 npm start
