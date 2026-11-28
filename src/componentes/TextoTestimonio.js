@@ -42,20 +42,7 @@ return(
       imagen='emma'
       />
 
-            <Testimonio 
-      nombre='Hitori Gotō'
-      pais='Japon'
-      cargo='Ingeniero de Software'
-      empresa='STARRY'
-      testimonio={
-        <>
-        E-eh... bu-bueno... y-yo...
-        A-antes de conocerlas, mi vida era básicamente tocar la guitarra sola en mi armario oscuro y... y hablar con el moho de la pared. No tenía amigos, me daba pánico hasta pedir una bebida en una cafetería y cada vez que alguien me miraba sentía que me iba a derretir como un cubo de hielo al sol o que me iba a dar un ataque al corazón.
-        </>
-      }
-      imagen='bocchi'
-      />
-      
+               
       </div>
 );
     }
